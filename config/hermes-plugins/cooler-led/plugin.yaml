@@ -1,0 +1,8 @@
+manifest_version: 1
+name: cooler-led
+version: "0.1.0"
+description: "/cooler command and deterministic routing for CPU cooler LED color requests."
+author: "hermes-ops"
+kind: standalone
+provides_hooks:
+  - pre_gateway_dispatch
